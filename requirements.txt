@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+keras
+keras-tuner
+torch
+torchvision
+torchaudio
+ncps
